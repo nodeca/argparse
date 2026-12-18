@@ -217,7 +217,7 @@ function TempDirMixin (cls) {
 
         tearDown () {
             process.chdir(this.old_dir)
-            fs.rmdirSync(this.temp_dir, { recursive: true })
+            fs.rmSync(this.temp_dir, { recursive: true })
         }
 
         create_readonly_file (filename) {
